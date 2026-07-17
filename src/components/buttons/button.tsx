@@ -1,6 +1,6 @@
 import { StyledButton } from "./styledButton";
 import type { ButtonProps as MuiButtonProps } from "@mui/material";
-export type ButtonVariant = "primary" | "outline" | "text" | "secondary";
+import type { ButtonVariant } from "./styledButton";
 
 export interface ButtonProps extends Omit<MuiButtonProps, "variant"> {
   buttonVariant?: ButtonVariant;
