@@ -1,5 +1,6 @@
 import "./App.css";
 import { Button } from "./components/buttons/button";
+import { Checkbox } from "./components/checkbox/checkbox";
 
 function App() {
   return (
@@ -8,7 +9,10 @@ function App() {
       <Button buttonVariant="secondary">Button</Button>
       <Button buttonVariant="outline">Button</Button>
       <Button buttonVariant="text">Button</Button>
-      {/* <Button variant="disabled">Button</Button> */}
+
+      <Checkbox variant="inactive" />
+      <Checkbox variant="active" />
+      <Checkbox variant="active" disabled  />
     </div>
   );
 }
