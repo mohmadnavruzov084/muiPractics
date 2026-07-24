@@ -21,7 +21,7 @@ function App() {
       <Modal
         open={open}
         onClose={() => setOpen(false)}
-        variant="danger"
+        variant="warning"
         title="Modal Window"
       >
         When you do something noble and beautiful and nobody noticed, do not be
