@@ -190,3 +190,6 @@
   align-items: flex-start;
   margin-left: 10px;
 }
+* {
+  font-family: "Inter", sans-serif;
+}
