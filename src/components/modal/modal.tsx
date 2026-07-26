@@ -36,11 +36,11 @@ const colors = {
 };
 
 const cancelColors = {
-  defaultClose: "#f7f5ff",
-  dangerClose: "#ffe8e8",
-  successClose: "#e7faf5",
-  warningClose: "#fefadc",
-  infoClose: "#ebeeff",
+  default: "#f7f5ff",
+  danger: "#ffe8e8",
+  success: "#e7faf5",
+  warning: "#fefadc",
+  info: "#ebeeff",
 };
 
 const icons = {
@@ -72,7 +72,7 @@ export const Modal = ({
   cancelText = "Cancel",
 }: ModalProps) => {
   const confirmColor = colors[variant];
-  const cancel = cancelColors[`${variant}Close` as keyof typeof cancelColors];
+  const cancelColor = cancelColors[variant];
   const icon = icons[variant];
 
   return (
@@ -99,7 +99,7 @@ export const Modal = ({
         </ConfirmButton>
         <CancelButton
           onClick={onClose}
-          cancelcolor={cancel}
+          cancelcolor={cancelColor}
           confirmcolor={confirmColor}
         >
           {cancelText}
